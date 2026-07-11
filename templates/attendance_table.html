@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance Records</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Background video -->
+    <video autoplay muted loop id="bg-video">
+        <source src="static/videos/background.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <div id="video-overlay"></div>
+    
+    <div class="container">
+        <h2>Attendance Records</h2>
+
+        {% if records %}
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Roll Number</th>
+                        <th>Date & Time</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for r in records %}
+                    <tr>
+                        <td>{{ r['Name'] }}</td>
+                        <td>{{ r['Roll'] }}</td>
+                        <td>{{ r['Date'] }}</td>
+                        <td class="status {{ r['Status']|lower }}">{{ r['Status'] }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        {% else %}
+            <p>No attendance records found.</p>
+        {% endif %}
+
+        <div class="buttons">
+            <a href="/" class="btn back">⬅ Back</a>
+            <a href="/clear_attendance" class="btn danger" onclick="return confirm('Are you sure you want to clear all attendance records?')">🗑 Clear All</a>
+            
+            <!-- ✅ New button to view Excel sheet -->
+            <a href="{{ url_for('open_attendance_sheet') }}" class="btn info" target="_blank">
+                📘 View Excel Sheet
+            </a>
+        </div>
+
+        
+
+    </div>
+</body>
+</html>

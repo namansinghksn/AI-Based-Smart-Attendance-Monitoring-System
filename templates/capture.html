@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Capture Images</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Background video -->
+    <video autoplay muted loop id="bg-video">
+        <source src="static/videos/background.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <div id="video-overlay"></div>
+    
+    <div class="container">
+        <h2>Capture Student Images</h2>
+        <form action="/capture" method="POST">
+            <label>Name:</label>
+            <input type="text" name="name" required>
+            <label>Roll Number:</label>
+            <input type="text" name="roll" required>
+            <button type="submit" class="btn">Start Capture</button>
+        </form>
+        <a href="/" class="btn back">⬅ Back</a>
+    </div>
+</body>
+</html>
