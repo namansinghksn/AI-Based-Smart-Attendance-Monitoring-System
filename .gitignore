@@ -1,0 +1,14 @@
+# Large files
+*.zip
+static/videos/background_original.mp4
+
+# Python
+__pycache__/
+*.pyc
+.vscode/
+
+attendance.xlsx
+students.xlsx
+
+trained_faces/encodings.pkl
+dataset/
