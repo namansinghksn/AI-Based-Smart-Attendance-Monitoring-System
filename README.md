@@ -125,41 +125,45 @@ http://127.0.0.1:5000/
 
 ---
 
-🐛 Troubleshooting
-1. face_recognition_models Error
+### Troubleshooting
+# 1. face_recognition_models Error
 
 If you see:
 
-Please install face_recognition_models
+Please install **face_recognition_models**
 
 Run:
-
+```bash
 pip install face-recognition-models
+```
 
-If pkg_resources error occurs:
+If **pkg_resources error** occurs:
 
+```bash
 pip install "setuptools<81"
-2. Camera Not Opening
+```
 
-Check:
+## 2. Camera Not Opening
+
+**Check:**
 
 Camera permission is enabled.
 No other application is using webcam.
 Correct camera device is selected.
 
-Windows:
+**Windows:**
 
 Settings → Privacy → Camera → Enable Access
-3. No Face Encoding Created
+## 3. No Face Encoding Created
 
-Possible reasons:
+**Possible reasons:**
 
 Poor lighting
 Face not visible clearly
 Blurry images
 Multiple faces detected
 
-Capture clear front-facing images.
+**Capture clear front-facing images.**
 
 
 
@@ -185,9 +189,9 @@ Users can generate these files themselves by capturing and training their own fa
 - Email notifications
 
 ---
+## 👨‍💻 Author
 
-
-
+## Naman Singh
 ---
 
 > **Note:** This project is not deployed online. GitHub Pages does not support Flask applications with OpenCV and Face Recognition. Please clone the repository and run the application locally to test all features.
