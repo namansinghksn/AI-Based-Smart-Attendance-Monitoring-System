@@ -167,7 +167,7 @@ http://127.0.0.1:5000/
 
 
 ### Troubleshooting
-# 1. face_recognition_models Error
+## 1. face_recognition_models Error
 
 If you see:
 
